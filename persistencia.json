@@ -1,0 +1,32 @@
+{
+  "cataleg": [
+    {
+      "id": "12345",
+      "titol": "El Quijote",
+      "autor": "Cervantes",
+      "prestat": false
+    },
+    {
+      "id": "54321",
+      "titol": "Rebelión en la Granja",
+      "autor": "Orwell",
+      "prestat": true
+    }
+  ],
+  "lectors": [
+    {
+      "id": "1",
+      "nom": "Pablo"
+    },
+    {
+      "id": "2",
+      "nom": "Leo"
+    }
+  ],
+  "prestecs": [
+    {
+      "idLector": "2",
+      "idLlibre": "54321"
+    }
+  ]
+}
